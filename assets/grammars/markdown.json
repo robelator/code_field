@@ -1,0 +1,22 @@
+{
+  "name": "markdown",
+  "aliases": ["md"],
+  "patterns": [
+    {
+      "match": "(?m)^#{1,6}\\s+.+$",
+      "name": "section"
+    },
+    {
+      "match": "\\*\\*(?:[^*]|\\*[^*])+\\*\\*",
+      "name": "strong"
+    },
+    {
+      "match": "`[^`]+`",
+      "name": "code"
+    },
+    {
+      "match": "\\[[^\\]]+\\]\\([^)]+\\)",
+      "name": "link"
+    }
+  ]
+}

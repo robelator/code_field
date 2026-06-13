@@ -1,0 +1,26 @@
+name: code_field
+description: "A modular, framework-agnostic interactive text field for Flutter with plugin-based syntax highlighting, markdown, slash/mention triggers, and code completion."
+version: 0.1.3
+homepage: https://github.com/robertmollentze/code_field
+repository: https://github.com/robertmollentze/code_field
+issue_tracker: https://github.com/robertmollentze/code_field/issues
+
+environment:
+  sdk: ^3.11.5
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  assets:
+    - assets/grammars/json.json
+    - assets/grammars/sql.json
+    - assets/grammars/dart.json
+    - assets/grammars/markdown.json

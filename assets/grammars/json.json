@@ -1,0 +1,24 @@
+{
+  "name": "json",
+  "aliases": ["jsonc", "jsonl"],
+  "patterns": [
+    {
+      "match": "\"(?:\\\\.|[^\"\\\\])*\"(?=\\s*:)",
+      "name": "attr",
+      "priority": 9
+    },
+    {
+      "match": "\"(?:\\\\.|[^\"\\\\])*\"",
+      "name": "string",
+      "priority": 8
+    },
+    {
+      "match": "\\b(?:true|false|null)\\b",
+      "name": "literal"
+    },
+    {
+      "match": "-?\\b\\d+(?:\\.\\d+)?(?:[eE][+-]?\\d+)?\\b",
+      "name": "number"
+    }
+  ]
+}
